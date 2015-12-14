@@ -1,1 +1,2 @@
+## Filter
 To filter the list click in the text box at the top of the window. There you can write a part of a name, year or type of a computer or a part of a name, year of death/birth of a scientist. The list below should then display scientist or computers that match your input. 
