@@ -1,2 +1,0 @@
-## Sorting
-The list can be sorted by name, gender, year of birth, year of death of the scientist or after the computers name, year, type or if it was built or not. Example: to sort the scientists list by name in ascending order simply click at the top of the column where it says name. To sort by descending order click twice at the top of the column where it says name. 
