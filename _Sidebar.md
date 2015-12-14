@@ -1,4 +1,4 @@
-### [Home](home)
+### [Home](wiki)
 * [Adding an item](add)
 * [Deleting an item](delete)
 * [Restoring an item](delete#restore)
