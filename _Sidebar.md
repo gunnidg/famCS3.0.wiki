@@ -1,6 +1,6 @@
 ### [Home](wiki)
 * [Adding an item](add)
-* [Deleting an item](delete)
+* [Deleting an item](wiki#delete)
 * [Restoring an item](delete#restore)
 * [Editing an item](edit)
 * [Filter the list](filter)
