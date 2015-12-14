@@ -1,1 +1,2 @@
+## Editing
 To edit a computer/scientist choose the computer/scientist from the list that you want to change and then click on the edit computer/scientist button at the bottom off the window. Then change the information that you want to edit. Click on the Update scientist button when finished. The information that you don’t change will stay the same. 
