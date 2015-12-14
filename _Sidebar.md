@@ -1,2 +1,2 @@
-[Add Person](#)
-[Add Computer](#)
+* [Add Person](#)
+* [Add Computer](#)
