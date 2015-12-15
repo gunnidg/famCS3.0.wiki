@@ -6,7 +6,7 @@ Information about the program: The program holds the following information about
 
 Designers
 
-Fjóla Baldursdóttir Gunnar Davíð Gunnarsson Helga Karlsdóttir Sigurður Guðmundsson Smári Björn Gunnarsson
+Fjóla Baldursdóttir, Gunnar Davíð Gunnarsson, Helga Karlsdóttir, Sigurður Guðmundsson and Smári Björn Gunnarsson
 
 In the list below you can see basic "how to" of using famCS.
 
