@@ -20,6 +20,8 @@ In the list below you can see basic "how to" of using famCS.
 
 ## Add
 
+To add a scientist or a computer to the list click on the add scientist/computer button at the bottom left corner of the window.
+When all the information has been filled out click on the Add scientist button at the bottom of the screen. The new scientist/computer should be visible in the list.
 
 
 ## Delete
